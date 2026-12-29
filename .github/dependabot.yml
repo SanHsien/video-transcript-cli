@@ -3,6 +3,8 @@ updates:
   # fleet-waiver: multi-commit -- 2026-12-29 自 ai-inbox 獨立建立，晚於艦隊一次性歷史壓縮
   - package-ecosystem: "pip"
     directory: "/"
+    # 下限是實機驗證過的版本；範圍已容許新版時不要再開 PR 抬高它。
+    versioning-strategy: increase-if-necessary
     schedule:
       interval: "weekly"
       day: "monday"
