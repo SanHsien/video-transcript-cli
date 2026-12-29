@@ -1,0 +1,23 @@
+{
+  "$comment": "每月依賴檢查用：已經看過、但這次不升的決定。deferredLatest 記下當時審視的版本，PyPI 一超過它就自動恢復提醒。",
+  "deferrals": {
+    "yt-dlp": {
+      "deferredLatest": "2026.12.12",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Floor matches the locally verified Windows 11 installation (2026.10.26); 2026.12.12 has not yet been tested against a live download in this repo."
+    },
+    "nvidia-cublas-cu12": {
+      "deferredLatest": "12.9.3.13",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Floor matches the locally verified RTX 3060 CUDA installation (12.9.2.10); 12.9.3.13 has not yet been smoke-tested on GPU transcription."
+    },
+    "nvidia-cudnn-cu12": {
+      "deferredLatest": "9.29.0.40",
+      "reviewed": "2026-12-29",
+      "revisit": "2027-01-29",
+      "reason": "Floor matches the locally verified RTX 3060 CUDA installation (9.28.1.4); 9.29.0.40 has not yet been smoke-tested on GPU transcription."
+    }
+  }
+}

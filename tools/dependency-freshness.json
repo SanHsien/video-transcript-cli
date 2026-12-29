@@ -1,0 +1,7 @@
+{
+  "pypi": [
+    "requirements.txt",
+    "requirements-cuda.txt"
+  ],
+  "github_actions": true
+}
