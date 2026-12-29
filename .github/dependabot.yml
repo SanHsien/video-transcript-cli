@@ -12,6 +12,15 @@ updates:
     labels:
       - "dependencies"
       - "pip"
+    ignore:
+      - dependency-name: "av"
+        versions: [">=17.0.0"]
+      - dependency-name: "yt-dlp"
+        versions: ["=2026.12.12"]
+      - dependency-name: "nvidia-cublas-cu12"
+        versions: ["=12.9.3.13"]
+      - dependency-name: "nvidia-cudnn-cu12"
+        versions: ["=9.29.0.40"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
