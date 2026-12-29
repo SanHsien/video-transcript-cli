@@ -1,3 +1,3 @@
-yt-dlp>=2026.10.26
+yt-dlp>=2026.12.12
 faster-whisper>=1.2.1
 av>=14,<17  # freshness-hold: faster-whisper 1.2.1 calls av.open(..., metadata_errors="ignore") which av>=17 removed; kept for direct faster-whisper callers alongside runtime patch
